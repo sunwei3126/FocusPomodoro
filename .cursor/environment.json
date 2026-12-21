@@ -1,0 +1,7 @@
+{
+  "platform": "macos",
+  "macos": {
+    "xcode": "27.2"
+  },
+  "install": "[ ! -d '/agent/repos/FocusPomodoro' ] || cd '/agent/repos/FocusPomodoro' || exit $?\nxcodegen generate"
+}
