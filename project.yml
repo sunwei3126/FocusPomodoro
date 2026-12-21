@@ -33,3 +33,27 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         CURRENT_PROJECT_VERSION: 1
         MARKETING_VERSION: 1.0
+  FocusPomodoroTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - FocusPomodoroTests
+    dependencies:
+      - target: FocusPomodoro
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.cloud.FocusPomodoroTests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
+schemes:
+  FocusPomodoro:
+    build:
+      targets:
+        FocusPomodoro: all
+        FocusPomodoroTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - FocusPomodoroTests

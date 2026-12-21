@@ -7,15 +7,38 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		039BA51418A9DB0A18008F71 /* PomodoroEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D42F80C4000B2BF22FAA45D9 /* PomodoroEngineTests.swift */; };
+		40AE58A2D7E333AC0EB31D3E /* RoundStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76780455ABA7DC4C7B9EFE9A /* RoundStore.swift */; };
+		48B07CCFE60020A400E87476 /* DailySummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C5E35EDBAB0C3C36938B3AF /* DailySummary.swift */; };
 		49B788E328430A1BE49CAB0B /* FocusPomodoroApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC97E785BB95275DC4C94EA9 /* FocusPomodoroApp.swift */; };
+		6171C4265BC8E10024EDF839 /* TimeEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3685079FE540038AA9078C40 /* TimeEntry.swift */; };
+		987AC718A1357A2D62D499F9 /* PomodoroEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E7E068BB193ED524087E447 /* PomodoroEngine.swift */; };
 		A1165EE8EF5DEE89B4355424 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A5B7A498A356A3EB2F512F4 /* ContentView.swift */; };
 		AFFE4C0443862B6257DD3D8D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 35C79F598EB54044D1F11366 /* Assets.xcassets */; };
+		E764423F49F720614676A3A2 /* PomodoroNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93DC8E4EF17DA80909E10620 /* PomodoroNotifications.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D4150A6F8C3CE716602CDBC1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5B135F7BF3E108E7D7B19E3E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2394E768AAE020DD0275FF7B;
+			remoteInfo = FocusPomodoro;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		168D1558EB11E246DB831D9D /* FocusPomodoro.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FocusPomodoro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C5E35EDBAB0C3C36938B3AF /* DailySummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailySummary.swift; sourceTree = "<group>"; };
+		21E8205484A81E2E2F9524BC /* FocusPomodoroTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FocusPomodoroTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		35C79F598EB54044D1F11366 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3685079FE540038AA9078C40 /* TimeEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeEntry.swift; sourceTree = "<group>"; };
+		4E7E068BB193ED524087E447 /* PomodoroEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroEngine.swift; sourceTree = "<group>"; };
+		76780455ABA7DC4C7B9EFE9A /* RoundStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundStore.swift; sourceTree = "<group>"; };
 		8A5B7A498A356A3EB2F512F4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		93DC8E4EF17DA80909E10620 /* PomodoroNotifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroNotifications.swift; sourceTree = "<group>"; };
+		D42F80C4000B2BF22FAA45D9 /* PomodoroEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroEngineTests.swift; sourceTree = "<group>"; };
 		DC97E785BB95275DC4C94EA9 /* FocusPomodoroApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusPomodoroApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -24,6 +47,7 @@
 			isa = PBXGroup;
 			children = (
 				475B956F420B40DE2901D450 /* FocusPomodoro */,
+				551273EC4565289054AF0DE0 /* FocusPomodoroTests */,
 				F4464BEA7BDF14C78B89DB1E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -33,15 +57,29 @@
 			children = (
 				35C79F598EB54044D1F11366 /* Assets.xcassets */,
 				8A5B7A498A356A3EB2F512F4 /* ContentView.swift */,
+				1C5E35EDBAB0C3C36938B3AF /* DailySummary.swift */,
 				DC97E785BB95275DC4C94EA9 /* FocusPomodoroApp.swift */,
+				4E7E068BB193ED524087E447 /* PomodoroEngine.swift */,
+				93DC8E4EF17DA80909E10620 /* PomodoroNotifications.swift */,
+				76780455ABA7DC4C7B9EFE9A /* RoundStore.swift */,
+				3685079FE540038AA9078C40 /* TimeEntry.swift */,
 			);
 			path = FocusPomodoro;
+			sourceTree = "<group>";
+		};
+		551273EC4565289054AF0DE0 /* FocusPomodoroTests */ = {
+			isa = PBXGroup;
+			children = (
+				D42F80C4000B2BF22FAA45D9 /* PomodoroEngineTests.swift */,
+			);
+			path = FocusPomodoroTests;
 			sourceTree = "<group>";
 		};
 		F4464BEA7BDF14C78B89DB1E /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				168D1558EB11E246DB831D9D /* FocusPomodoro.app */,
+				21E8205484A81E2E2F9524BC /* FocusPomodoroTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -66,6 +104,24 @@
 			productName = FocusPomodoro;
 			productReference = 168D1558EB11E246DB831D9D /* FocusPomodoro.app */;
 			productType = "com.apple.product-type.application";
+		};
+		D9A9652DD80F1E2A4E9DE21D /* FocusPomodoroTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C5DCE14047BA8B2256EB27D /* Build configuration list for PBXNativeTarget "FocusPomodoroTests" */;
+			buildPhases = (
+				AA1F0E05129B471756356D2A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D1BC5EA32803BE0F5F274C66 /* PBXTargetDependency */,
+			);
+			name = FocusPomodoroTests;
+			packageProductDependencies = (
+			);
+			productName = FocusPomodoroTests;
+			productReference = 21E8205484A81E2E2F9524BC /* FocusPomodoroTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -93,6 +149,7 @@
 			projectRoot = "";
 			targets = (
 				2394E768AAE020DD0275FF7B /* FocusPomodoro */,
+				D9A9652DD80F1E2A4E9DE21D /* FocusPomodoroTests */,
 			);
 		};
 /* End PBXProject section */
@@ -114,11 +171,32 @@
 			buildActionMask = 2147483647;
 			files = (
 				A1165EE8EF5DEE89B4355424 /* ContentView.swift in Sources */,
+				48B07CCFE60020A400E87476 /* DailySummary.swift in Sources */,
 				49B788E328430A1BE49CAB0B /* FocusPomodoroApp.swift in Sources */,
+				987AC718A1357A2D62D499F9 /* PomodoroEngine.swift in Sources */,
+				E764423F49F720614676A3A2 /* PomodoroNotifications.swift in Sources */,
+				40AE58A2D7E333AC0EB31D3E /* RoundStore.swift in Sources */,
+				6171C4265BC8E10024EDF839 /* TimeEntry.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA1F0E05129B471756356D2A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				039BA51418A9DB0A18008F71 /* PomodoroEngineTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D1BC5EA32803BE0F5F274C66 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2394E768AAE020DD0275FF7B /* FocusPomodoro */;
+			targetProxy = D4150A6F8C3CE716602CDBC1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		0EB06B6B073E891E28C27702 /* Debug */ = {
@@ -213,6 +291,42 @@
 			};
 			name = Debug;
 		};
+		4EF28494B72890DC8419D156 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cloud.FocusPomodoroTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusPomodoro.app/FocusPomodoro";
+			};
+			name = Debug;
+		};
+		C30FE6E804BA7B2C0F113971 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cloud.FocusPomodoroTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusPomodoro.app/FocusPomodoro";
+			};
+			name = Release;
+		};
 		D151ABD2F5E143B4D61AA25B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -306,6 +420,15 @@
 			buildConfigurations = (
 				0EB06B6B073E891E28C27702 /* Debug */,
 				E40E7BFF737665266858EA43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8C5DCE14047BA8B2256EB27D /* Build configuration list for PBXNativeTarget "FocusPomodoroTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4EF28494B72890DC8419D156 /* Debug */,
+				C30FE6E804BA7B2C0F113971 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
